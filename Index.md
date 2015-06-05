@@ -2,6 +2,12 @@
 
 ## Links
 
+### Papers and articles
+
+- http://www.ala.org/alcts/resources/org/cat/research/linked-data
+
+- http://www.semantic-web-journal.net/content/enabling-geospatial-semantic-web-parliament-and-geosparql
+
 ### Foundations
 
 - http://en.wikipedia.org/wiki/Web_Ontology_Language
