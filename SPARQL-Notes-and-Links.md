@@ -1,4 +1,4 @@
-- Video From [_Learning SPARQL_]() author Bob DuCharme: [SPARQL in 11 minutes](http://www.snee.com/bobdc.blog/)
+- Video From [_Learning SPARQL_](http://www.amazon.com/Learning-SPARQL-Bob-DuCharme/dp/1449306594) author Bob DuCharme: [SPARQL in 11 minutes](http://www.snee.com/bobdc.blog/)
 
 - Some good background on GeoSPARQL: [Enabling the Geospatial Semantic Web with Parliament and GeoSPARQL](http://www.semantic-web-journal.net/content/enabling-geospatial-semantic-web-parliament-and-geosparql)
 
